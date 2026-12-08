@@ -7601,8 +7601,12 @@ obs_date,source,metric,value,unit,note
 2026-11-29,wikipedia,pageviews,95496.0,count,Grand_Theft_Auto_VI
 2026-11-30,price,close,237.61,usd,
 2026-11-30,price,pct_vs_entry,-4.956,pct,entry=250.0
+2026-11-30,wikipedia,pageviews,93575.0,count,Grand_Theft_Auto_VI
 2026-12-01,options,iv_near_near,56.77,pct,exp=2026-12-04 atm±10%
 2026-12-01,options,put_call_oi_near,0.7222,ratio,exp=2026-12-04
+2026-12-01,price,close,240.78,usd,
+2026-12-01,price,pct_vs_entry,-3.688,pct,entry=250.0
+2026-12-01,wikipedia,pageviews,79450.0,count,Grand_Theft_Auto_VI
 2026-12-01,youtube,53C6gUqRpK4_like_view_ratio,0.016989,ratio,Grand Theft Auto VI: An Extended Look — Now Playing
 2026-12-01,youtube,53C6gUqRpK4_likes,86860.0,count,Grand Theft Auto VI: An Extended Look — Now Playing
 2026-12-01,youtube,53C6gUqRpK4_views,5112697.0,count,Grand Theft Auto VI: An Extended Look — Now Playing
@@ -7662,3 +7666,77 @@ obs_date,source,metric,value,unit,note
 2026-12-01,youtube,tJbzMqJGH4k_like_view_ratio,0.044393,ratio,Grand Theft Auto VI: An Extended Look
 2026-12-01,youtube,tJbzMqJGH4k_likes,1790594.0,count,Grand Theft Auto VI: An Extended Look
 2026-12-01,youtube,tJbzMqJGH4k_views,40335228.0,count,Grand Theft Auto VI: An Extended Look
+2026-12-02,price,close,240.29,usd,
+2026-12-02,price,pct_vs_entry,-3.884,pct,entry=250.0
+2026-12-02,wikipedia,pageviews,67849.0,count,Grand_Theft_Auto_VI
+2026-12-03,price,close,229.2,usd,
+2026-12-03,price,pct_vs_entry,-8.32,pct,entry=250.0
+2026-12-03,wikipedia,pageviews,61793.0,count,Grand_Theft_Auto_VI
+2026-12-04,price,close,232.38,usd,
+2026-12-04,price,pct_vs_entry,-7.048,pct,entry=250.0
+2026-12-04,wikipedia,pageviews,57805.0,count,Grand_Theft_Auto_VI
+2026-12-05,wikipedia,pageviews,56109.0,count,Grand_Theft_Auto_VI
+2026-12-06,wikipedia,pageviews,60766.0,count,Grand_Theft_Auto_VI
+2026-12-07,price,close,232.03,usd,
+2026-12-07,price,pct_vs_entry,-7.188,pct,entry=250.0
+2026-12-08,options,iv_near_near,65.56,pct,exp=2026-12-11 atm±10%
+2026-12-08,options,put_call_oi_near,0.5035,ratio,exp=2026-12-11
+2026-12-08,youtube,53C6gUqRpK4_like_view_ratio,0.016935,ratio,Grand Theft Auto VI: An Extended Look — Now Playing
+2026-12-08,youtube,53C6gUqRpK4_likes,87047.0,count,Grand Theft Auto VI: An Extended Look — Now Playing
+2026-12-08,youtube,53C6gUqRpK4_views,5140140.0,count,Grand Theft Auto VI: An Extended Look — Now Playing
+2026-12-08,youtube,AvBcfBrBl60_like_view_ratio,0.020514,ratio,Grand Theft Auto VI: The Festival
+2026-12-08,youtube,AvBcfBrBl60_likes,57325.0,count,Grand Theft Auto VI: The Festival
+2026-12-08,youtube,AvBcfBrBl60_views,2794400.0,count,Grand Theft Auto VI: The Festival
+2026-12-08,youtube,EiQEBYDox_k_like_view_ratio,0.064099,ratio,Grand Theft Auto VI: Official Cover Art Reveal
+2026-12-08,youtube,EiQEBYDox_k_likes,1080650.0,count,Grand Theft Auto VI: Official Cover Art Reveal
+2026-12-08,youtube,EiQEBYDox_k_views,16859151.0,count,Grand Theft Auto VI: Official Cover Art Reveal
+2026-12-08,youtube,GVTE_MuInQg_like_view_ratio,0.020446,ratio,Grand Theft Auto VI: An Extended Look — Now Playing
+2026-12-08,youtube,GVTE_MuInQg_likes,69380.0,count,Grand Theft Auto VI: An Extended Look — Now Playing
+2026-12-08,youtube,GVTE_MuInQg_views,3393369.0,count,Grand Theft Auto VI: An Extended Look — Now Playing
+2026-12-08,youtube,INjHGpMRjRA_like_view_ratio,0.0555,ratio,Grand Theft Auto VI: Official Cover Art Reveal
+2026-12-08,youtube,INjHGpMRjRA_likes,280381.0,count,Grand Theft Auto VI: Official Cover Art Reveal
+2026-12-08,youtube,INjHGpMRjRA_views,5051914.0,count,Grand Theft Auto VI: Official Cover Art Reveal
+2026-12-08,youtube,L-9NI3mHZVo_like_view_ratio,0.020163,ratio,Grand Theft Auto VI: An Extended Look — Now Playing
+2026-12-08,youtube,L-9NI3mHZVo_likes,35683.0,count,Grand Theft Auto VI: An Extended Look — Now Playing
+2026-12-08,youtube,L-9NI3mHZVo_views,1769733.0,count,Grand Theft Auto VI: An Extended Look — Now Playing
+2026-12-08,youtube,MJOrsRRa9GM_like_view_ratio,0.008209,ratio,Grand Theft Auto VI: An Extended Look — Now Playing
+2026-12-08,youtube,MJOrsRRa9GM_likes,102499.0,count,Grand Theft Auto VI: An Extended Look — Now Playing
+2026-12-08,youtube,MJOrsRRa9GM_views,12486305.0,count,Grand Theft Auto VI: An Extended Look — Now Playing
+2026-12-08,youtube,QdBZY2fkU-0_like_view_ratio,0.039941,ratio,Grand Theft Auto VI Trailer 1
+2026-12-08,youtube,QdBZY2fkU-0_likes,12556747.0,count,Grand Theft Auto VI Trailer 1
+2026-12-08,youtube,QdBZY2fkU-0_views,314383843.0,count,Grand Theft Auto VI Trailer 1
+2026-12-08,youtube,T95WGWkx7P0_like_view_ratio,0.007571,ratio,Grand Theft Auto VI Now Available
+2026-12-08,youtube,T95WGWkx7P0_likes,148121.0,count,Grand Theft Auto VI Now Available
+2026-12-08,youtube,T95WGWkx7P0_views,19565356.0,count,Grand Theft Auto VI Now Available
+2026-12-08,youtube,TIPlpDAsfWo_like_view_ratio,0.009052,ratio,Grand Theft Auto VI: Pre-Load Now
+2026-12-08,youtube,TIPlpDAsfWo_likes,180012.0,count,Grand Theft Auto VI: Pre-Load Now
+2026-12-08,youtube,TIPlpDAsfWo_views,19886004.0,count,Grand Theft Auto VI: Pre-Load Now
+2026-12-08,youtube,VQRLujxTm3c_like_view_ratio,0.033975,ratio,Grand Theft Auto VI Trailer 2
+2026-12-08,youtube,VQRLujxTm3c_likes,6664562.0,count,Grand Theft Auto VI Trailer 2
+2026-12-08,youtube,VQRLujxTm3c_views,196160380.0,count,Grand Theft Auto VI Trailer 2
+2026-12-08,youtube,Xzxv75FjMJk_like_view_ratio,0.026554,ratio,Grand Theft Auto VI: An Extended Look — Now Playing
+2026-12-08,youtube,Xzxv75FjMJk_likes,30287.0,count,Grand Theft Auto VI: An Extended Look — Now Playing
+2026-12-08,youtube,Xzxv75FjMJk_views,1140587.0,count,Grand Theft Auto VI: An Extended Look — Now Playing
+2026-12-08,youtube,YmzCydc4qOk_like_view_ratio,0.028729,ratio,Grand Theft Auto VI: An Extended Look Coming August 27
+2026-12-08,youtube,YmzCydc4qOk_likes,121604.0,count,Grand Theft Auto VI: An Extended Look Coming August 27
+2026-12-08,youtube,YmzCydc4qOk_views,4232773.0,count,Grand Theft Auto VI: An Extended Look Coming August 27
+2026-12-08,youtube,_yl5ELcmugI_like_view_ratio,0.024982,ratio,Grand Theft Auto VI: Out Now
+2026-12-08,youtube,_yl5ELcmugI_likes,557474.0,count,Grand Theft Auto VI: Out Now
+2026-12-08,youtube,_yl5ELcmugI_views,22315341.0,count,Grand Theft Auto VI: Out Now
+2026-12-08,youtube,channel_subs,14300000.0,count,@RockstarGames
+2026-12-08,youtube,channel_views,2035258318.0,count,@RockstarGames
+2026-12-08,youtube,icy-lhqJhMQ_like_view_ratio,0.051926,ratio,Grand Theft Auto VI Launch Trailer
+2026-12-08,youtube,icy-lhqJhMQ_likes,175057.0,count,Grand Theft Auto VI Launch Trailer
+2026-12-08,youtube,icy-lhqJhMQ_views,3371282.0,count,Grand Theft Auto VI Launch Trailer
+2026-12-08,youtube,mAfR_ybf5WM_like_view_ratio,0.017448,ratio,Grand Theft Auto VI: An Extended Look — Now Playing
+2026-12-08,youtube,mAfR_ybf5WM_likes,81613.0,count,Grand Theft Auto VI: An Extended Look — Now Playing
+2026-12-08,youtube,mAfR_ybf5WM_views,4677602.0,count,Grand Theft Auto VI: An Extended Look — Now Playing
+2026-12-08,youtube,qq76pQsI1iw_like_view_ratio,0.033027,ratio,Grand Theft Auto VI: An Extended Look Coming August 27
+2026-12-08,youtube,qq76pQsI1iw_likes,360305.0,count,Grand Theft Auto VI: An Extended Look Coming August 27
+2026-12-08,youtube,qq76pQsI1iw_views,10909385.0,count,Grand Theft Auto VI: An Extended Look Coming August 27
+2026-12-08,youtube,rz1B4B2yBZY_like_view_ratio,0.021541,ratio,Grand Theft Auto VI Launch Trailer
+2026-12-08,youtube,rz1B4B2yBZY_likes,1936097.0,count,Grand Theft Auto VI Launch Trailer
+2026-12-08,youtube,rz1B4B2yBZY_views,89878680.0,count,Grand Theft Auto VI Launch Trailer
+2026-12-08,youtube,tJbzMqJGH4k_like_view_ratio,0.044166,ratio,Grand Theft Auto VI: An Extended Look
+2026-12-08,youtube,tJbzMqJGH4k_likes,1791990.0,count,Grand Theft Auto VI: An Extended Look
+2026-12-08,youtube,tJbzMqJGH4k_views,40573966.0,count,Grand Theft Auto VI: An Extended Look
